@@ -25,7 +25,7 @@ export const experiences: ExperienceItem[] = [
     organization: 'UCLA Gaming Tournament',
     period: '2024 – Present',
     impact:
-      'Planned and executed large-scale gaming competitions at UCLA from the ground up — coordinating 100+ participants, managing brackets, handling logistics, and making sure the event actually ran smoothly.',
+      'Planned and executed large-scale gaming competitions at UCLA from the ground up — coordinating 50+ participants, managing brackets, handling logistics, and making sure the event actually ran smoothly.',
     tags: ['Event Management', 'Logistics', 'Scale', 'UCLA'],
     emoji: '🎮',
   },
